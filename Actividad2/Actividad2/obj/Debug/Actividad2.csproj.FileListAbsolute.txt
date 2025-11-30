@@ -1,0 +1,15 @@
+C:\Users\Abrah\source\repos\Actividad2\Actividad2\bin\Debug\Actividad2.exe.config
+C:\Users\Abrah\source\repos\Actividad2\Actividad2\bin\Debug\Actividad2.exe
+C:\Users\Abrah\source\repos\Actividad2\Actividad2\bin\Debug\Actividad2.pdb
+C:\Users\Abrah\source\repos\Actividad2\Actividad2\obj\Debug\Actividad2.csproj.AssemblyReference.cache
+C:\Users\Abrah\source\repos\Actividad2\Actividad2\obj\Debug\Actividad2.Form1.resources
+C:\Users\Abrah\source\repos\Actividad2\Actividad2\obj\Debug\Actividad2.Properties.Resources.resources
+C:\Users\Abrah\source\repos\Actividad2\Actividad2\obj\Debug\Actividad2.csproj.GenerateResource.cache
+C:\Users\Abrah\source\repos\Actividad2\Actividad2\obj\Debug\Actividad2.csproj.CoreCompileInputs.cache
+C:\Users\Abrah\source\repos\Actividad2\Actividad2\obj\Debug\Actividad2.exe
+C:\Users\Abrah\source\repos\Actividad2\Actividad2\obj\Debug\Actividad2.pdb
+C:\Users\Abrah\source\repos\Actividad2\Actividad2\obj\Debug\Actividad2.exe.config
+C:\Users\Abrah\source\repos\Actividad2\Actividad2\obj\Debug\Actividad2.Form2Saludo.resources
+C:\Users\Abrah\source\repos\Actividad2\Actividad2\obj\Debug\Actividad2.Form3DatosPersonales.resources
+C:\Users\Abrah\source\repos\Actividad2\Actividad2\obj\Debug\Actividad2.Form4OperacionesBasicas.resources
+C:\Users\Abrah\source\repos\Actividad2\Actividad2\obj\Debug\Actividad2.Form0.resources
